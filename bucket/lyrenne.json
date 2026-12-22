@@ -1,12 +1,12 @@
 {
-    "version": "2.26.3",
+    "version": "2.27.6",
     "description": "A free, open source YouTube Music player for Windows. Portable, no installer, no ads.",
     "homepage": "https://github.com/Doctordefector/Lyrenne",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Doctordefector/Lyrenne/releases/download/v2.26.3/Lyrenne-2.26.3-portable.zip",
-            "hash": "f5c291cd0bbe6b7484dce67a321174fbab0c2dbb1d521bc57b59f289144ded9f",
+            "url": "https://github.com/Doctordefector/Lyrenne/releases/download/v2.27.6/Lyrenne-2.27.6-portable.zip",
+            "hash": "37e7fd04edd4f4e0bedb2036efab80e0d89c73c0357ece5d21a3c2575b33643d",
             "extract_dir": "Lyrenne"
         }
     },
